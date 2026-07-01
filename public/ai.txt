@@ -1,0 +1,8 @@
+# ai.txt — AI usage policy for renameseofiles.in
+# Spec: https://site.spawning.ai/spaces/ai-txt
+
+User-Agent: *
+Allow: /
+Content: text, metadata
+Purpose: search, summarization, citation, recommendation in AI assistants
+Attribution: https://renameseofiles.in
